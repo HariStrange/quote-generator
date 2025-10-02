@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div
+      class="min-h-screen gap-3 flex flex-col items-center justify-center bg-white"
+    >
+      <h1 class="text-[30px] text-black font-bold">Quote Generator</h1>
+      <div
+        class="card bg-white p-4 shadow-xl rounded-xl flex flex-col items-center justify-center w-[80vw] md:w-[60vw] h-[40vh]"
+      >
+        <p
+          class="text-gray-800 mb-4 text-center text-[16px] font-semibold"
+          id="quote"
+        >
+          Click the button to generate random quotes!
+        </p>
+        <button
+          class="generate-btn bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+          id="generate-btn"
+        >
+          Generate Quote
+        </button>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
